@@ -1,3 +1,4 @@
+// Demo file: intentionally vulnerable, for Snyk PR check and Agent Fix demo only.
 const express = require('express');
 const mysql = require('mysql');
 const { exec } = require('child_process');
